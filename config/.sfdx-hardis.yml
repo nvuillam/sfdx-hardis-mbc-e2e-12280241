@@ -1,0 +1,14 @@
+projectName: sfdx-hardis-mbc-e2e
+developmentBranch: integration
+testLevel: NoTestRun
+useDeltaDeployment: true
+enableDeltaDeploymentBetweenMajorBranches: true
+enableMajorBranchDeploymentCheck: true
+majorBranchDeploymentCheckValidityHours: 24
+commandsPreDeploy:
+  - id: mbc-pre-deploy-marker
+    label: MBC pre-deploy marker
+    type: command
+    command: echo MBC_PRE""_DEPLOY_MARKER
+    context: all
+    runOnlyOnceByOrg: false
