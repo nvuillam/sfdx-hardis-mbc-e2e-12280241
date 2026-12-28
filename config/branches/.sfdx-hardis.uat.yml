@@ -1,2 +1,4 @@
 mergeTargets:
   - main
+targetUsername: test-ppq9lb0rylql@example.com
+instanceUrl: https://force-speed-7292-dev-ed.scratch.my.salesforce.com
